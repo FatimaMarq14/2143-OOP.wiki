@@ -37,5 +37,5 @@
 *  **[SOLID Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/SOLID-Principles)**
 *  **[Static (Methods and Variables)](https://github.com/FatimaMarq14/2143-OOP/wiki/Static-(Methods-and-Variables))**
 *  **[Testing in OOP (Unit Testing, Test-Driven Development)](https://github.com/FatimaMarq14/2143-OOP/wiki/Testing-in-OOP-(Unit-Testing,-Test-Driven-Development))**
-*  **[UML Diagrams and Modeling](https://github.com/FatimaMarq14/2143-OOP/wiki/UMLDiagrams-and-Modeling)**
+*  **[UML Diagrams and Modeling](https://github.com/FatimaMarq14/2143-OOP/wiki/UML-Diagrams-and-Modeling)**
 *  **[Virtual](https://github.com/FatimaMarq14/2143-OOP/wiki/Virtual)**
