@@ -25,7 +25,7 @@
 *  **[Member Variable](https://github.com/FatimaMarq14/2143-OOP/wiki/Member-Variable)**
 *  **[Memory Management (Garbage Collection, Pointers)](https://github.com/FatimaMarq14/2143-OOP/wiki/Memory-Management-(Garbage-Collection,-Pointers))**
 *  **[Method Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Method-Overloading)**
-*  **[Method](https://github.com/FatimaMarq14/2143-OOP/wiki/Mehtod)**
+*  **[Method](https://github.com/FatimaMarq14/2143-OOP/wiki/Method)**
 *  **[Multiple Inheritance](https://github.com/FatimaMarq14/2143-OOP/wiki/Multiple-Inheritance)**
 *  **[Multithreading in OOP (time permitting)](https://github.com/FatimaMarq14/2143-OOP/wiki/Mulithreading-in-OOP-(time-permitting))**
 *  **[Object Relationships (Association, Aggregation, Composition)](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Relationships-(Association,-Aggregation,-Composition))**
