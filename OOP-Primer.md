@@ -2,11 +2,11 @@ Welcome to the 2143-OOP wiki!
 
  Abstract Classes and Interfaces
  Abstraction
- Access Modifiers (Public, Private, Protected)
+ Access Modifiers (Public, Private, Protected
  Attributes / Properties
  Class Variable
  Classes and Objects
- Collections and Iterators
+ Collections and Iterators 
  Composition
  Constructors and Destructors
  Design Patterns (e.g., Singleton, Factory, Observer)
