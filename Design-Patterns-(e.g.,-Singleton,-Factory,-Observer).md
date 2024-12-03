@@ -1,0 +1,1 @@
+Design Patterns (e.g., Singleton, Factory, Observer)
