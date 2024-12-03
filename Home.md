@@ -1,6 +1,6 @@
 *  **[Abstract Classes and Interfaces](https://github.com/FatimaMarq14/2143-OOP/wiki/Abstract-Classes-and-Interfaces)**
 *  **[Abstraction](https://github.com/FatimaMarq14/2143-OOP/wiki/Abstraction)**
-*  **[Abstraction](https://github.com/FatimaMarq14/2143-OOP/wiki/Access-Modifiers-(Public,-Private,-Protected))**
+*  **[Access Modifiers (Public, Private, Protected)](https://github.com/FatimaMarq14/2143-OOP/wiki/Access-Modifiers-(Public,-Private,-Protected))**
 *  **Attributes / Properties**
 *  **Class Variable**
 *  **Classes and Objects**
