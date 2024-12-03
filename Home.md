@@ -2,7 +2,7 @@
 ## Wiki Page for Object Oriented Programming
 
 
-### The following are the keywords and concepts included in my GithubWiki! 
+The following are the keywords and concepts included in my GithubWiki! 
 
 
 *  **[Abstract Classes and Interfaces](https://github.com/FatimaMarq14/2143-OOP/wiki/Abstract-Classes-and-Interfaces)**
