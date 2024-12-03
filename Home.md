@@ -8,7 +8,7 @@
 *  **[Abstract Classes and Interfaces](https://github.com/FatimaMarq14/2143-OOP/wiki/Abstract-Classes-and-Interfaces)**
 *  **[Abstraction](https://github.com/FatimaMarq14/2143-OOP/wiki/Abstraction)**
 *  **[Access Modifiers (Public, Private, Protected)](https://github.com/FatimaMarq14/2143-OOP/wiki/Access-Modifiers-(Public,-Private,-Protected))**
-*  **[Attributes / Properties](https://github.com/FatimaMarq14/2143-OOP/wiki/Attributes-/-Properties)**
+*  **[Attributes / Properties](https://github.com/FatimaMarq14/2143-OOP/wiki/Attributes---Properties)**
 *  **[Class Variable](https://github.com/FatimaMarq14/2143-OOP/wiki/Class-Variable)**
 *  **[Classes and Object](https://github.com/FatimaMarq14/2143-OOP/wiki/Classes-and-Object)**
 *  **[Collections and Iterators](https://github.com/FatimaMarq14/2143-OOP/wiki/Collections-and-Iterators)**
