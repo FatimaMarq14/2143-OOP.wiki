@@ -27,7 +27,7 @@
 *  **[Method Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Method-Overloading)**
 *  **[Method](https://github.com/FatimaMarq14/2143-OOP/wiki/Method)**
 *  **[Multiple Inheritance](https://github.com/FatimaMarq14/2143-OOP/wiki/Multiple-Inheritance)**
-*  **[Multithreading in OOP (time permitting)](https://github.com/FatimaMarq14/2143-OOP/wiki/Mulithreading-in-OOP-(time-permitting))**
+*  **[Multithreading in OOP (time permitting)](https://github.com/FatimaMarq14/2143-OOP/wiki/Multithreading-in-OOP-(time-permitting))**
 *  **[Object Relationships (Association, Aggregation, Composition)](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Relationships-(Association,-Aggregation,-Composition))**
 *  **[Object-Oriented Design Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Oriented-Design-Principles)**
 *  **[Operator Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Operator-Overloading)**
