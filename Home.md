@@ -17,7 +17,7 @@
 *  **[Design Patterns (e.g., Singleton, Factory, Observer)](https://github.com/FatimaMarq14/2143-OOP/wiki/Design-Patterns-(e.g.,-Singleton,-Factory,-Observer))**
 *  **[Encapsulation](https://github.com/FatimaMarq14/2143-OOP/wiki/Encapsulation)**
 *  **[Exception Handling](https://github.com/FatimaMarq14/2143-OOP/wiki/Exception-Handling)**
-*  **[File I/O in OOP](https://github.com/FatimaMarq14/2143-OOP/wiki/File-I/O-in-OOP)**
+*  **[File I/O in OOP](https://github.com/FatimaMarq14/2143-OOP/wiki/File-I-O-in-OOP)**
 *  **[Friends](https://github.com/FatimaMarq14/2143-OOP/wiki/Friends)**
 *  **[Generics and Templates](https://github.com/FatimaMarq14/2143-OOP/wiki/Generics-and-Templates)**
 *  **[Inheritance](https://github.com/FatimaMarq14/2143-OOP/wiki/Inheritance)**
@@ -33,7 +33,7 @@
 *  **[Operator Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Operator-Overloading)**
 *  **[Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Overloading)**
 *  **[Polymorphism](https://github.com/FatimaMarq14/2143-OOP/wiki/Polymorphism)**
-*  **[Public / Private / Protected](https://github.com/FatimaMarq14/2143-OOP/wiki/Public-/-Private-/-Protected)**
+*  **[Public / Private / Protected](https://github.com/FatimaMarq14/2143-OOP/wiki/Public---Private---Protected)**
 *  **[SOLID Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/SOLID-Principles)**
 *  **[Static (Methods and Variables)](https://github.com/FatimaMarq14/2143-OOP/wiki/Static-(Methods-and-Variables))**
 *  **[Testing in OOP (Unit Testing, Test-Driven Development)](https://github.com/FatimaMarq14/2143-OOP/wiki/Testing-in-OOP-(Unit-Testing,-Test-Driven-Development))**
