@@ -57,7 +57,7 @@ Output: Input is 10 0
 Exception caught: Division by zero error!
 ```
 
-![exception handling](https://www.embedded.com/wp-content/uploads/sites/2/contenteetimes-images-design-embedded-2016-08-cw0819-ehs-c.jpg)
+![exceptionhandling](https://www.embedded.com/wp-content/uploads/sites/2/media-1298431-cw0819-ehs-c-t.jpg)
 
 ### Sources:
 https://www.embedded.com/c-exception-handling/
