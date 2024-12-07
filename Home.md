@@ -29,7 +29,6 @@ The following are the keywords and concepts included in my GithubWiki!
 *  **[Multiple Inheritance](https://github.com/FatimaMarq14/2143-OOP/wiki/Multiple-Inheritance)**
 *  **[Multithreading in OOP (time permitting)](https://github.com/FatimaMarq14/2143-OOP/wiki/Multithreading-in-OOP-(time-permitting))**
 *  **[Object Relationships (Association, Aggregation, Composition)](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Relationships-(Association,-Aggregation,-Composition))**
-*  **[Object-Oriented Design Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/Object%E2%80%90Oriented-Design-Principles)**
 *  **[Operator Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Operator-Overloading)**
 *  **[Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Overloading)**
 *  **[Polymorphism](https://github.com/FatimaMarq14/2143-OOP/wiki/Polymorphism)**
