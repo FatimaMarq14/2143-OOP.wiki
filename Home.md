@@ -30,7 +30,6 @@ The following are the keywords and concepts included in my GithubWiki!
 *  **[Multithreading in OOP (time permitting)](https://github.com/FatimaMarq14/2143-OOP/wiki/Multithreading-in-OOP-(time-permitting))**
 *  **[Object Relationships (Association, Aggregation, Composition)](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Relationships-(Association,-Aggregation,-Composition))**
 *  **[Operator Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Operator-Overloading)**
-*  **[Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Overloading)**
 *  **[Polymorphism](https://github.com/FatimaMarq14/2143-OOP/wiki/Polymorphism)**
 *  **[Public / Private / Protected](https://github.com/FatimaMarq14/2143-OOP/wiki/Public---Private---Protected)**
 *  **[SOLID Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/SOLID-Principles)**
