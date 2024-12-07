@@ -31,7 +31,6 @@ The following are the keywords and concepts included in my GithubWiki!
 *  **[Object Relationships (Association, Aggregation, Composition)](https://github.com/FatimaMarq14/2143-OOP/wiki/Object-Relationships-(Association,-Aggregation,-Composition))**
 *  **[Operator Overloading](https://github.com/FatimaMarq14/2143-OOP/wiki/Operator-Overloading)**
 *  **[Polymorphism](https://github.com/FatimaMarq14/2143-OOP/wiki/Polymorphism)**
-*  **[SOLID Principles](https://github.com/FatimaMarq14/2143-OOP/wiki/SOLID-Principles)**
 *  **[Static (Methods and Variables)](https://github.com/FatimaMarq14/2143-OOP/wiki/Static-(Methods-and-Variables))**
 *  **[UML Diagrams and Modeling](https://github.com/FatimaMarq14/2143-OOP/wiki/UML-Diagrams-and-Modeling)**
 *  **[Virtual](https://github.com/FatimaMarq14/2143-OOP/wiki/Virtual)**
